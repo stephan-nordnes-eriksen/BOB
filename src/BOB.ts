@@ -28,6 +28,11 @@ const VOID_ELEMENTS = [
 	"isindex",
 ];
 
+// Attribute values are escaped; text content is not (see README "Escaping").
+function escapeAttr(value: unknown): string {
+	return String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
 export default class BOB {
 	static _data: unknown = null;
 
@@ -213,13 +218,13 @@ export default class BOB {
 			printself += "<" + this.type + " ";
 			for (const key in this.options) {
 				if (!((key === "style" && this.object_style) || (key === "id" && this.object_id) || (key === "class" && this.object_class))) {
-					printself += key + "=\"" + this.options[key] + "\" ";
+					printself += key + "=\"" + escapeAttr(this.options[key]) + "\" ";
 				}
 			}
 
-			if (this.object_class) printself += "class=\"" + this.object_class + "\" ";
-			if (this.object_id) printself += "id=\"" + this.object_id + "\" ";
-			if (this.object_style) printself += "style=\"" + this.object_style + "\" ";
+			if (this.object_class) printself += "class=\"" + escapeAttr(this.object_class) + "\" ";
+			if (this.object_id) printself += "id=\"" + escapeAttr(this.object_id) + "\" ";
+			if (this.object_style) printself += "style=\"" + escapeAttr(this.object_style) + "\" ";
 
 			printself = printself.slice(0, -1);
 

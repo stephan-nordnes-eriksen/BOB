@@ -75,3 +75,18 @@ test("nested do", () => {
     "<div><p><span>1</span><span>2</span></p><p><span>1</span><span>2</span></p></div>",
   );
 });
+
+test("attribute values are escaped", () => {
+  assert.equal(
+    new BOB("ul").do(['x" onmouseover="alert(1)']).i("li", {title: BOB.data}).s(),
+    '<ul><li title="x&quot; onmouseover=&quot;alert(1)"></li></ul>',
+  );
+  assert.equal(
+    new BOB("a", {href: "?a=1&b=2"}).class('c"<>').id("i\"").style('x:"y"').s(),
+    '<a href="?a=1&amp;b=2" class="c&quot;&lt;&gt;" id="i&quot;" style="x:&quot;y&quot;"></a>',
+  );
+});
+
+test("text content is not escaped", () => {
+  assert.equal(new BOB("h1").content("BOB is awesome! <3").s(), "<h1>BOB is awesome! <3</h1>");
+});
