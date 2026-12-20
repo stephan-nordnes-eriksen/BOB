@@ -105,3 +105,10 @@
 {"time":"2026-12-20T22:44:17Z","kind":"model","ms":166,"task":3,"action":"code review"}
 {"time":"2026-12-20T22:44:17Z","kind":"git","ms":0,"command":"git diff","calls":1,"task":3,"action":"code review"}
 {"time":"2026-12-20T22:44:17Z","kind":"git","ms":58,"command":"git grep","calls":1,"call_ms":58,"task":3,"action":"code review"}
+{"time":"2026-12-20T22:44:22Z","kind":"setup","ms":982,"task":3,"action":"review fix"}
+{"time":"2026-12-20T22:44:57Z","kind":"startup","ms":112725,"task":2,"action":"code review"}
+{"time":"2026-12-20T22:44:58Z","kind":"model","ms":162,"task":2,"action":"code review"}
+{"time":"2026-12-20T22:44:58Z","kind":"git","ms":0,"command":"git rev-parse","calls":1,"task":2,"action":"code review"}
+{"time":"2026-12-20T22:44:58Z","kind":"git","ms":4,"command":"git diff","calls":2,"call_ms":4,"task":2,"action":"code review"}
+{"time":"2026-12-20T22:44:58Z","kind":"git","ms":162,"command":"git show","calls":3,"call_ms":166,"task":2,"action":"code review"}
+{"time":"2026-12-20T22:44:58Z","kind":"git","ms":5,"command":"git log","calls":1,"call_ms":10,"task":2,"action":"code review"}
