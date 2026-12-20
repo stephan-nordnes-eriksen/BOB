@@ -45,3 +45,11 @@
 {"time":"2026-12-20T18:38:33Z","kind":"check","ms":24094,"task":1,"action":"message"}
 {"time":"2026-12-20T18:38:35Z","kind":"delivery","ms":2610,"task":1,"action":"message"}
 {"time":"2026-12-20T18:38:44Z","kind":"model","ms":6054,"task":1,"action":"task_review"}
+{"time":"2026-12-20T18:38:47Z","kind":"setup","ms":1147,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"startup","ms":154816,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"model","ms":36,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"git","ms":1,"command":"git rev-parse","calls":2,"call_ms":1,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"git","ms":0,"command":"git diff","calls":1,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"files","ms":0,"calls":1,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"git","ms":1,"command":"git show","calls":2,"call_ms":1,"task":1,"action":"code review"}
+{"time":"2026-12-20T18:41:22Z","kind":"bash","ms":0,"command":"cat","calls":1,"task":1,"action":"code review"}

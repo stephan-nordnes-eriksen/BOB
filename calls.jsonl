@@ -26,3 +26,9 @@
 {"time":"2026-12-20T19:37:33.789294+01:00","task":1,"action":"message","tool":"Bash","command":"git commit","detail":"git commit -q -m … returning BOB.","ms":208,"result":"ok"}
 {"time":"2026-12-20T19:37:37.932733+01:00","task":1,"action":"message","tool":"Bash","command":"git show","detail":"git show HEAD -- README.md","ms":47,"result":"ok"}
 {"time":"2026-12-20T19:37:58.171298+01:00","task":1,"action":"message","tool":"Bash","command":"git log","detail":"git log --oneline -2","ms":58,"result":"ok"}
+{"time":"2026-12-20T19:41:22.152435+01:00","task":1,"action":"code review","tool":"Bash","command":"git rev-parse","detail":"git rev-parse refs/heads/tm/1 refs/remotes/origin/master","ms":0,"result":"ok"}
+{"time":"2026-12-20T19:41:22.155392+01:00","task":1,"action":"code review","tool":"Bash","command":"git diff","detail":"git diff … -- src test tsconfig.json package.json README.md .nvmrc .gitignore .npmignore config.js bower.json app","ms":0,"result":"ok"}
+{"time":"2026-12-20T19:41:22.179811+01:00","task":1,"action":"code review","tool":"Bash","command":"git show","detail":"git show …","ms":0,"result":"ok"}
+{"time":"2026-12-20T19:41:22.182211+01:00","task":1,"action":"code review","tool":"Bash","command":"git show","detail":"git show …","ms":0,"result":"ok"}
+{"time":"2026-12-20T19:41:22.183424+01:00","task":1,"action":"code review","tool":"Bash","command":"git rev-parse","detail":"git rev-parse HEAD","ms":0,"result":"ok"}
+{"time":"2026-12-20T19:41:22.18497+01:00","task":1,"action":"code review","tool":"Bash","command":"cat","detail":"cat dist/BOBChildArray.d.ts","ms":0,"result":"ok"}
