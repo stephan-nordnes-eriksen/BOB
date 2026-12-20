@@ -4,21 +4,25 @@ BOB is a simple and powerful javascript pipe system for building complex XML and
 ![BOB](/BOB.png?raw=true)
 
 # Install:
-Download the repo, or copy the small (<8 KB) [`public/BOB.standalone.min.js`](public/BOB.standalone.min.js). It is completely standalone: no external libraries are needed.
+## Browser
+Use the small standalone build, `dist/BOB.standalone.min.js`. It is completely standalone: no external libraries are needed, and it defines a global `BOB`.
 
 Then in your html's header tag
 ```html
 
-	<script src="/BOB.standalone.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bob-xml/dist/BOB.standalone.min.js"></script>
 ```
 
 ## NPM
 `npm install bob-xml`
 
-## Bower
-Deprecated, but should still work
+```js
+const BOB = require("bob-xml")
+// or
+import BOB from "bob-xml"
+```
 
-`bower install BOB`
+TypeScript types are included.
 
 
 # Usage:
@@ -42,7 +46,7 @@ new BOB("div").insert("span").s() //=> "<div><span></span></div>"
 new BOB("div").append("span").id("some_id").s() //=> "<div></div><span id=\"some_id\"></span>"
 new BOB("div").append("span").up().id("some_id").s() //=> "<div id=\"some_id\"></div><span></span>"
 new BOB("ul").do([1,2,3]).insert("li").content(BOB.data).s() //=> <ul><li>1</li><li>2</li><li>3</li></ul>
-data = [1,2,3]; new BOB("ul").do(data).insert("li", {"data-property": BOB.data}).id(BOB.data).s() //=> <ul><li id="1" data-property="1"></li><li id="2" data-property="2"></li><li id="3" data-property="3"></li></ul>
+data = [1,2,3]; new BOB("ul").do(data).insert("li", {"data-property": BOB.data}).id(BOB.data).s() //=> <ul><li data-property="1" id="1"></li><li data-property="2" id="2"></li><li data-property="3" id="3"></li></ul>
 new BOB("ul").do([1,2,3]).insert("li").up().id(BOB.data).s() //INVALID //=> The BOB.data will not be set and you will get the output of: "<ul><li></li><li></li><li></li></ul>".
 new BOB("ul").do([1,2,3]).insert("li").content(function(){return BOB.data() + 2}).s() //=> <ul><li>3</li><li>4</li><li>5</li></ul>
 data_modifier = function(){return BOB.data() + 2}; new BOB("ul").do([1,2,3]).insert("li").content(data_modifier).s() //=> <ul><li>3</li><li>4</li><li>5</li></ul>
@@ -152,7 +156,7 @@ Here you see `BOB.data` which is a special variable which represents the individ
 ```js
 let data = [1,2,3]
 new BOB("ul").do(data).insert("li", {"data-property": BOB.data}).id(BOB.data).s()
-//=> <ul><li id="1" data-property="1"></li><li id="2" data-property="2"></li><li id="3" data-property="3"></li></ul>
+//=> <ul><li data-property="1" id="1"></li><li data-property="2" id="2"></li><li data-property="3" id="3"></li></ul>
 ```
 
 However, if you use the `up` command and go out of the scope of `do`, `BOB.data` might not work. The behaviour is undefined so errors and/or strange behaviour might occur. Eg:
@@ -184,12 +188,13 @@ It is possible to get a pretty printed version of the XML/HTML, with the `.prett
 
 ```js
 new BOB("article").a("lol").i("photo").co("test").a("test2").i("price").co("200euro").pp()
-#=> "</article>\n<lol>\n\t<photo>\n\t\ttest\n\t</photo>\n\t<test2>\n\t\t<price>\n\t\t\t200euro\n\t\t</price>\n\t</test2>\n</lol>"
+//=> "<article>\n</article>\n<lol>\n\t<photo>\n\t\ttest\n\t</photo>\n\t<test2>\n\t\t<price>\n\t\t\t200euro\n\t\t</price>\n\t</test2>\n</lol>"
 ```
 
 This string will print as the following:
 
 ```
+<article>
 </article>
 <lol>
     <photo>
@@ -229,7 +234,7 @@ Now you can get tight and cozy syntax like this:
 
 ```js
 new BOB("div").i("img", {"src":"some.png"}).u().d([1,2,3]).i("p.number").co(BOB.d).s()
-//=> "<div><img src="some.png"></img><p class="number">1</p><p class="number">2</p><p class="number">3</p></div>"
+//=> "<div><img src="some.png" /><p class="number">1</p><p class="number">2</p><p class="number">3</p></div>"
 ```
 
 ## Some complex examples
@@ -255,7 +260,7 @@ new BOB("div#wrapper").insert("div#searchbar").up().insert("footer").do(["team",
 TODO: get simple and complex examples comparing BOB, d3 and jQuery. And, also, pure JS, maybe.
 
 # Important notes:
-Currently, BOB has no unit tests, so it cannot be considered production ready. 
+BOB has a small test suite, but it should not be considered production ready.
 
 Please help contribute to this project. It is brand new, and there are probably loads of features that can be added. 
 
@@ -267,6 +272,15 @@ Please note: This library is not in active development
 - Adding nested data-aquisition data, eg: `new BOB("div").do(["a", "b"]).do([1,2]).in("a").class(BOB.data[0]).co(BOB.data[1]) //=> <div><a class="a">1</a><a class="a">2</a><a class="b">1</a><a class="b">2</a></div>`
 - Automatically detect if option value is a function. If so, create a callback for it. Eg: new BOB("a", {"onclick": function(){alert "some shit"}}).co("call me")
  //=> <a onclick="BOB.callbacks\[N\]();">call me</a> (this can be problematic with BOB.data. Solution: pass BOB.data into the callback.) => {"onclick": function(data){alert(data+1)}} => <a onclick="BOB.callbacks\[N\]('parsed BOB.data');". The same approach can be used other places as well.
+
+# Development
+BOB is written in TypeScript (`src/`). With Node.js 22 or newer (see `.nvmrc`):
+
+```sh
+npm install
+npm run build # writes dist/
+npm test      # builds, then runs the tests in test/
+```
 
 # License
 MIT
