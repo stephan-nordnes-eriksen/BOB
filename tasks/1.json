@@ -2,7 +2,7 @@
   "id": 1,
   "description": "This repository is quite old. I want to modernise it. Convert the coffeescript to typescript, and add any build step that is necessary. Also, update node versions and any dependency. In short, bring it up-to-date",
   "title": "Convert CoffeeScript to TypeScript, modernise repo",
-  "status": "waiting",
+  "status": "review",
   "tags": [
     "typescript",
     "migration",
@@ -14,7 +14,8 @@
   "auto_start": true,
   "annotations": [
     "tm does not run git in /Users/stephaneriksen/.tm/worktrees/BOB-9e5fc39f/1: /Users/stephaneriksen/github/BOB/.git/worktrees/1 is not a directory. Examine the git files, or remove the worktree and start the task again",
-    "Question: The agent asks for hosts for agent default. You can permit them only for this task, or for all the next tasks of the agent.\n\nThe reason: The task replaces the old CoffeeScript/Brunch dev dependencies with TypeScript and esbuild. npm install needs registry.npmjs.org, which the sandbox blocks (403 \"host is not on the allow list\"). Without it I cannot install the new tools, build, run the tests or write the new package-lock.json. The TypeScript port is already written in the worktree; this is the last blocker.\n\nThe changes:\n- Add the domain registry.npmjs.org to allowed_domains"
+    "Question: The agent asks for hosts for agent default. You can permit them only for this task, or for all the next tasks of the agent.\n\nThe reason: The task replaces the old CoffeeScript/Brunch dev dependencies with TypeScript and esbuild. npm install needs registry.npmjs.org, which the sandbox blocks (403 \"host is not on the allow list\"). Without it I cannot install the new tools, build, run the tests or write the new package-lock.json. The TypeScript port is already written in the worktree; this is the last blocker.\n\nThe changes:\n- Add the domain registry.npmjs.org to allowed_domains",
+    "The user approved the change of agent default: Add the domain registry.npmjs.org to allowed_domains."
   ],
   "base": "origin/master",
   "base_commit": "21b8087cfd266c1cec6f38578b9914913d50663f",
@@ -24,5 +25,9 @@
     "name": "demo"
   },
   "created": "2026-12-20T18:05:36Z",
-  "modified": "2026-12-20T18:24:41Z"
+  "modified": "2026-12-20T18:38:35Z",
+  "runtime": {
+    "review_since": "2026-12-20T18:38:35Z",
+    "check": "passed"
+  }
 }

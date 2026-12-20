@@ -15,3 +15,14 @@
 {"time":"2026-12-20T19:24:05.277377+01:00","task":1,"action":"first run","tool":"Bash","command":"node","detail":"node -e …","ms":135,"result":"ok"}
 {"time":"2026-12-20T19:24:08.922827+01:00","task":1,"action":"first run","tool":"Bash","command":"git rm","detail":"git rm -rq --cached node_modules","ms":306,"result":"ok"}
 {"time":"2026-12-20T19:24:24.471299+01:00","task":1,"action":"first run","tool":"Bash","command":"python3","detail":"python3 -","ms":225,"result":"ok"}
+{"time":"2026-12-20T19:36:31.207079+01:00","task":1,"action":"message","tool":"Bash","command":"npm install","detail":"npm install -D typescript esbuild","ms":5334,"result":"ok"}
+{"time":"2026-12-20T19:36:38.733819+01:00","task":1,"action":"message","tool":"Bash","command":"npm test","detail":"npm test","ms":1487,"result":"ok"}
+{"time":"2026-12-20T19:36:42.525065+01:00","task":1,"action":"message","tool":"Bash","command":"npm test","detail":"npm test","ms":1611,"result":"ok"}
+{"time":"2026-12-20T19:36:49.039254+01:00","task":1,"action":"message","tool":"Bash","command":"npm run","detail":"npm run build","ms":726,"result":"ok"}
+{"time":"2026-12-20T19:37:00.476025+01:00","task":1,"action":"message","tool":"Bash","command":"s/--bundle","detail":"s/--bundle --format=iife/--bundle --keep-names … …","ms":1501,"result":"ok"}
+{"time":"2026-12-20T19:37:11.423706+01:00","task":1,"action":"message","tool":"Bash","command":"ln","detail":"ln -s … …","ms":451,"result":"ok"}
+{"time":"2026-12-20T19:37:22.132228+01:00","task":1,"action":"message","tool":"Bash","command":"git show","detail":"git show HEAD:public/BOB.standalone.js …","ms":108,"result":"ok"}
+{"time":"2026-12-20T19:37:25.703531+01:00","task":1,"action":"message","tool":"Bash","command":"cat","detail":"cat test/BOB.test.js","ms":2342,"result":"ok"}
+{"time":"2026-12-20T19:37:33.789294+01:00","task":1,"action":"message","tool":"Bash","command":"git commit","detail":"git commit -q -m … returning BOB.","ms":208,"result":"ok"}
+{"time":"2026-12-20T19:37:37.932733+01:00","task":1,"action":"message","tool":"Bash","command":"git show","detail":"git show HEAD -- README.md","ms":47,"result":"ok"}
+{"time":"2026-12-20T19:37:58.171298+01:00","task":1,"action":"message","tool":"Bash","command":"git log","detail":"git log --oneline -2","ms":58,"result":"ok"}

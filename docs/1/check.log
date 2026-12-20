@@ -1,0 +1,248 @@
+
+> bob-xml@0.1.1 test
+> npm run build && node --test
+
+
+> bob-xml@0.1.1 build
+> tsc && esbuild src/index.ts --bundle --keep-names --format=cjs --outfile=dist/index.js && esbuild src/index.ts --bundle --keep-names --format=iife --global-name=BOB --minify --outfile=dist/BOB.standalone.min.js
+
+
+  dist/index.js  8.5kb
+
+⚡ Done in 12ms
+
+  dist/BOB.standalone.min.js  4.9kb
+
+⚡ Done in 1ms
+TAP version 13
+# Subtest: tag
+ok 1 - tag
+  ---
+  duration_ms: 0.800583
+  type: 'test'
+  ...
+# Subtest: s
+ok 2 - s
+  ---
+  duration_ms: 0.120125
+  type: 'test'
+  ...
+# Subtest: class
+ok 3 - class
+  ---
+  duration_ms: 0.071542
+  type: 'test'
+  ...
+# Subtest: id
+ok 4 - id
+  ---
+  duration_ms: 0.059792
+  type: 'test'
+  ...
+# Subtest: selector class
+ok 5 - selector class
+  ---
+  duration_ms: 0.116042
+  type: 'test'
+  ...
+# Subtest: selector id
+ok 6 - selector id
+  ---
+  duration_ms: 0.047042
+  type: 'test'
+  ...
+# Subtest: style
+ok 7 - style
+  ---
+  duration_ms: 0.114667
+  type: 'test'
+  ...
+# Subtest: content
+ok 8 - content
+  ---
+  duration_ms: 0.157917
+  type: 'test'
+  ...
+# Subtest: attributes
+ok 9 - attributes
+  ---
+  duration_ms: 0.307333
+  type: 'test'
+  ...
+# Subtest: append
+ok 10 - append
+  ---
+  duration_ms: 0.319166
+  type: 'test'
+  ...
+# Subtest: prepend
+ok 11 - prepend
+  ---
+  duration_ms: 0.115
+  type: 'test'
+  ...
+# Subtest: insert
+ok 12 - insert
+  ---
+  duration_ms: 0.046416
+  type: 'test'
+  ...
+# Subtest: append id
+ok 13 - append id
+  ---
+  duration_ms: 0.037375
+  type: 'test'
+  ...
+# Subtest: append up id
+ok 14 - append up id
+  ---
+  duration_ms: 0.039167
+  type: 'test'
+  ...
+# Subtest: do content
+ok 15 - do content
+  ---
+  duration_ms: 0.100667
+  type: 'test'
+  ...
+# Subtest: do options id
+ok 16 - do options id
+  ---
+  duration_ms: 0.738042
+  type: 'test'
+  ...
+# Subtest: do up id
+ok 17 - do up id
+  ---
+  duration_ms: 0.064958
+  type: 'test'
+  ...
+# Subtest: do function
+ok 18 - do function
+  ---
+  duration_ms: 0.046375
+  type: 'test'
+  ...
+# Subtest: shorthand
+ok 19 - shorthand
+  ---
+  duration_ms: 0.058375
+  type: 'test'
+  ...
+# Subtest: pretty
+ok 20 - pretty
+  ---
+  duration_ms: 0.046833
+  type: 'test'
+  ...
+# Subtest: pretty prepend
+ok 21 - pretty prepend
+  ---
+  duration_ms: 0.035458
+  type: 'test'
+  ...
+# Subtest: team
+ok 22 - team
+  ---
+  duration_ms: 0.040625
+  type: 'test'
+  ...
+# Subtest: wrapper
+ok 23 - wrapper
+  ---
+  duration_ms: 0.044916
+  type: 'test'
+  ...
+# Subtest: onclick
+ok 24 - onclick
+  ---
+  duration_ms: 0.053834
+  type: 'test'
+  ...
+# Subtest: onclick prepend
+ok 25 - onclick prepend
+  ---
+  duration_ms: 0.053708
+  type: 'test'
+  ...
+# Subtest: void with content
+ok 26 - void with content
+  ---
+  duration_ms: 0.028333
+  type: 'test'
+  ...
+# Subtest: option overridden
+ok 27 - option overridden
+  ---
+  duration_ms: 0.0385
+  type: 'test'
+  ...
+# Subtest: option kept
+ok 28 - option kept
+  ---
+  duration_ms: 0.032167
+  type: 'test'
+  ...
+# Subtest: multi append
+ok 29 - multi append
+  ---
+  duration_ms: 0.031042
+  type: 'test'
+  ...
+# Subtest: do append
+ok 30 - do append
+  ---
+  duration_ms: 0.053958
+  type: 'test'
+  ...
+# Subtest: do prepend
+ok 31 - do prepend
+  ---
+  duration_ms: 0.052625
+  type: 'test'
+  ...
+# Subtest: do insert insert
+ok 32 - do insert insert
+  ---
+  duration_ms: 0.044833
+  type: 'test'
+  ...
+# Subtest: do pp
+ok 33 - do pp
+  ---
+  duration_ms: 0.03925
+  type: 'test'
+  ...
+# Subtest: do do empty
+ok 34 - do do empty
+  ---
+  duration_ms: 0.042625
+  type: 'test'
+  ...
+# Subtest: insert BOB instance
+ok 35 - insert BOB instance
+  ---
+  duration_ms: 0.114375
+  type: 'test'
+  ...
+# Subtest: standalone build defines a global BOB
+ok 36 - standalone build defines a global BOB
+  ---
+  duration_ms: 1.046125
+  type: 'test'
+  ...
+# Subtest: nested do
+ok 37 - nested do
+  ---
+  duration_ms: 0.052208
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 108.312209
