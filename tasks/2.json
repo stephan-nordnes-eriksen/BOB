@@ -2,7 +2,7 @@
   "id": 2,
   "description": "Add a GitHub Actions workflow (.github/workflows/ci.yml) that runs `npm ci` and `npm test` on push and pull_request, with a matrix over the supported Node LTS versions (22, 24, and the newest LTS). The repo has no CI today; `npm test` builds with tsc + esbuild and runs node:test against the built dist/. Task 1 only tested on Node 22 locally.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Every PR is checked on each supported Node version, including Node 24 from .nvmrc, which task 1 could not test locally.\n\nCon: About 20 lines of YAML to keep current, and some GitHub Actions minutes for each push.",
   "title": "Add CI for build and tests",
-  "status": "review",
+  "status": "countdown",
   "priority": "L",
   "tags": [
     "ci",
@@ -15,7 +15,6 @@
     1
   ],
   "annotations": [
-    "Pull request: tm did not push tm/2, because the branch changes protected files (push_gate_paths): .github/workflows/ci.yml. The forge runs a changed workflow of the branch with the secrets of the repository. Examine the change. Then run 'tm 2 push', or click 'Permit push' in the GUI.",
     "Task review: complexity 2, risk 8. Adds a new 22-line GitHub Actions CI workflow. Factor: changing the CI or tool settings (8). The workflow has not run yet. tm does not merge, because the work is outside the levels of the settings: the risk 8 is above the maximum 2. tm starts a code review at the level high. Then The Machine fixes the findings.\nWork done: yes, before the fix. The workflow runs npm ci and npm test on push and pull_request over Node 22, 24 and the newest LTS, which is the whole task.\nWhy complexity: One new small, standard YAML file with a simple matrix and four steps.\nWhy risk: The change adds a CI workflow file, which the CI-settings factor rates 8. The forge runs it with repo secrets, and it has not run on GitHub yet."
   ],
   "base": "origin/master",
@@ -27,11 +26,17 @@
     "task": 1
   },
   "created": "2026-12-20T18:37:43Z",
-  "modified": "2026-12-20T22:48:41Z",
+  "modified": "2026-12-20T23:03:07Z",
   "runtime": {
-    "review_since": "2026-12-20T22:48:41Z",
+    "countdown": {
+      "end": "2026-12-20T23:03:07Z",
+      "prompt": "The user permitted the push",
+      "plain": true,
+      "summary": "## Done\nAdded `.github/workflows/ci.yml`: on push and pull_request, it runs `npm ci` and `npm test` on ubuntu-latest with Node 22, 24 and `lts/*` (the newest LTS, Node 26 today). Uses actions/checkout@v6 and actions/setup-node@v6 with the npm cache. fail-fast is off, so each Node version reports its own result.\n\n## Decisions\n- I used `lts/*` and not a fixed number, so the newest LTS stays current without edits. When 22 reaches end of life (April 2027), remove it from the list.\n\n## Not checked\n- The workflow has not run on GitHub or in act. tm refuses run_actions for a changed workflow file; a person can run `tm 2 actions`. Locally `npm ci \u0026\u0026 npm test` passes, and the YAML parses.\n"
+    },
     "reviewed": "1a272520056795cc58dcf648beabbde4412b85c2",
     "push_held": "1a272520056795cc58dcf648beabbde4412b85c2",
+    "push_permit": "1a272520056795cc58dcf648beabbde4412b85c2",
     "check": "passed"
   }
 }
