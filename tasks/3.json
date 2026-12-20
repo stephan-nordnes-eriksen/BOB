@@ -8,6 +8,7 @@
     "security"
   ],
   "responsible": "demo",
+  "auto_start": true,
   "related_to": [
     1
   ],
@@ -17,5 +18,5 @@
     "task": 1
   },
   "created": "2026-12-20T18:43:41Z",
-  "modified": "2026-12-20T18:43:41Z"
+  "modified": "2026-12-20T19:23:15Z"
 }
