@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "description": "Add a GitHub Actions workflow (.github/workflows/ci.yml) that runs `npm ci` and `npm test` on push and pull_request, with a matrix over the supported Node LTS versions (22, 24, and the newest LTS). The repo has no CI today; `npm test` builds with tsc + esbuild and runs node:test against the built dist/. Task 1 only tested on Node 22 locally.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Every PR is checked on each supported Node version, including Node 24 from .nvmrc, which task 1 could not test locally.\n\nCon: About 20 lines of YAML to keep current, and some GitHub Actions minutes for each push.",
+  "title": "Add CI for build and tests",
+  "status": "pending",
+  "priority": "L",
+  "tags": [
+    "ci",
+    "followup",
+    "optional"
+  ],
+  "responsible": "demo",
+  "blocked_by": [
+    1
+  ],
+  "created_by": {
+    "kind": "agent",
+    "name": "default",
+    "task": 1
+  },
+  "created": "2026-12-20T18:37:43Z",
+  "modified": "2026-12-20T18:37:43Z"
+}
