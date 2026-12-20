@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "description": "This repository is quite old. I want to modernise it. Convert the coffeescript to typescript, and add any build step that is necessary. Also, update node versions and any dependency. In short, bring it up-to-date",
+  "title": "Convert CoffeeScript to TypeScript, modernise repo",
+  "status": "pending",
+  "tags": [
+    "typescript",
+    "migration",
+    "modernise"
+  ],
+  "agent": "default",
+  "responsible": "demo",
+  "effort": "xhigh",
+  "created_by": {
+    "kind": "user",
+    "name": "demo"
+  },
+  "created": "2026-12-20T18:05:36Z",
+  "modified": "2026-12-20T18:05:36Z"
+}
