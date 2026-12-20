@@ -2,7 +2,7 @@
   "id": 2,
   "description": "Add a GitHub Actions workflow (.github/workflows/ci.yml) that runs `npm ci` and `npm test` on push and pull_request, with a matrix over the supported Node LTS versions (22, 24, and the newest LTS). The repo has no CI today; `npm test` builds with tsc + esbuild and runs node:test against the built dist/. Task 1 only tested on Node 22 locally.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Every PR is checked on each supported Node version, including Node 24 from .nvmrc, which task 1 could not test locally.\n\nCon: About 20 lines of YAML to keep current, and some GitHub Actions minutes for each push.",
   "title": "Add CI for build and tests",
-  "status": "countdown",
+  "status": "review",
   "priority": "L",
   "tags": [
     "ci",
@@ -20,22 +20,17 @@
   "base": "origin/master",
   "base_commit": "957519420c550b462cc5040aff9692934de31f53",
   "session": "ebd46e20-761c-46b8-b827-52c003161821",
+  "pr": "https://github.com/stephan-nordnes-eriksen/BOB/pull/8",
   "created_by": {
     "kind": "agent",
     "name": "default",
     "task": 1
   },
   "created": "2026-12-20T18:37:43Z",
-  "modified": "2026-12-20T23:03:07Z",
+  "modified": "2026-12-20T23:03:23Z",
   "runtime": {
-    "countdown": {
-      "end": "2026-12-20T23:03:07Z",
-      "prompt": "The user permitted the push",
-      "plain": true,
-      "summary": "## Done\nAdded `.github/workflows/ci.yml`: on push and pull_request, it runs `npm ci` and `npm test` on ubuntu-latest with Node 22, 24 and `lts/*` (the newest LTS, Node 26 today). Uses actions/checkout@v6 and actions/setup-node@v6 with the npm cache. fail-fast is off, so each Node version reports its own result.\n\n## Decisions\n- I used `lts/*` and not a fixed number, so the newest LTS stays current without edits. When 22 reaches end of life (April 2027), remove it from the list.\n\n## Not checked\n- The workflow has not run on GitHub or in act. tm refuses run_actions for a changed workflow file; a person can run `tm 2 actions`. Locally `npm ci \u0026\u0026 npm test` passes, and the YAML parses.\n"
-    },
+    "review_since": "2026-12-20T23:03:23Z",
     "reviewed": "1a272520056795cc58dcf648beabbde4412b85c2",
-    "push_held": "1a272520056795cc58dcf648beabbde4412b85c2",
     "push_permit": "1a272520056795cc58dcf648beabbde4412b85c2",
     "check": "passed"
   }
