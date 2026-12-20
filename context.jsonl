@@ -71,3 +71,16 @@
 {"time":"2026-12-20T18:38:08Z","task":1,"kind":"git output","key":"git show","bytes":5980}
 {"time":"2026-12-20T18:38:47Z","task":1,"kind":"task input","bytes":64}
 {"time":"2026-12-20T18:41:22Z","task":1,"kind":"model text","bytes":3620}
+{"time":"2026-12-20T18:41:25Z","task":1,"kind":"task input","bytes":916}
+{"time":"2026-12-20T18:42:26Z","task":1,"kind":"bash output","key":"node","bytes":386}
+{"time":"2026-12-20T18:42:26Z","task":1,"kind":"bash input","key":"node","calls":1,"bytes":591}
+{"time":"2026-12-20T18:43:32Z","task":1,"kind":"model text","bytes":102}
+{"time":"2026-12-20T18:43:32Z","task":1,"kind":"sub-agent input","key":"Agent","calls":1,"bytes":3443}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"git input","key":"git log","calls":1,"bytes":205}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"git output","key":"git log","bytes":469}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"tm mcp input","key":"mcp__tm__write_document","calls":1,"bytes":2384}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"tm mcp output","key":"mcp__tm__write_document","bytes":27}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"model text","bytes":1701}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"sub-agent output","key":"Agent","bytes":2709}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"tm mcp input","key":"mcp__tm__add_task","calls":1,"bytes":960}
+{"time":"2026-12-20T18:43:56Z","task":1,"kind":"tm mcp output","key":"mcp__tm__add_task","bytes":15}

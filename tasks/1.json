@@ -16,22 +16,21 @@
     "tm does not run git in /Users/stephaneriksen/.tm/worktrees/BOB-9e5fc39f/1: /Users/stephaneriksen/github/BOB/.git/worktrees/1 is not a directory. Examine the git files, or remove the worktree and start the task again",
     "Question: The agent asks for hosts for agent default. You can permit them only for this task, or for all the next tasks of the agent.\n\nThe reason: The task replaces the old CoffeeScript/Brunch dev dependencies with TypeScript and esbuild. npm install needs registry.npmjs.org, which the sandbox blocks (403 \"host is not on the allow list\"). Without it I cannot install the new tools, build, run the tests or write the new package-lock.json. The TypeScript port is already written in the worktree; this is the last blocker.\n\nThe changes:\n- Add the domain registry.npmjs.org to allowed_domains",
     "The user approved the change of agent default: Add the domain registry.npmjs.org to allowed_domains.",
-    "Task review: complexity 7, risk 7. Full CoffeeScript-to-TypeScript port with a new build, new dependencies and removed Bower/public files. It also has small behaviour changes (nested do, invalid selector output). Factors: removing features (Bower, public/), changing the tool settings and build, and the agent's untested Node 24 note. tm does not merge, because the work is outside the levels of the settings: the complexity 7 is above the maximum 2, the risk 7 is above the maximum 2. tm starts a code review at the level medium. Then The Machine fixes the findings.\nWork done: yes. The agent ported the code, added the build, updated Node and the dependencies, and passed the tests. It put the optional CI work in follow-up task 2.\nWhy complexity: The change rewrites the whole codebase in TypeScript, adds a tsc and esbuild build, and replaces the dev dependencies and the package layout.\nWhy risk: It removes Bower support and the public/ build paths, which breaks existing consumers. It changes the build and the package entry points, and it alters runtime behaviour in nested do and invalid selectors."
+    "Task review: complexity 7, risk 7. Full CoffeeScript-to-TypeScript port with a new build, new dependencies and removed Bower/public files. It also has small behaviour changes (nested do, invalid selector output). Factors: removing features (Bower, public/), changing the tool settings and build, and the agent's untested Node 24 note. tm does not merge, because the work is outside the levels of the settings: the complexity 7 is above the maximum 2, the risk 7 is above the maximum 2. tm starts a code review at the level medium. Then The Machine fixes the findings.\nWork done: yes, before the fix. The agent ported the code, added the build, updated Node and the dependencies, and passed the tests. It put the optional CI work in follow-up task 2.\nWhy complexity: The change rewrites the whole codebase in TypeScript, adds a tsc and esbuild build, and replaces the dev dependencies and the package layout.\nWhy risk: It removes Bower support and the public/ build paths, which breaks existing consumers. It changes the build and the package entry points, and it alters runtime behaviour in nested do and invalid selectors."
   ],
   "base": "origin/master",
   "base_commit": "21b8087cfd266c1cec6f38578b9914913d50663f",
   "session": "68b2e0e7-6aa2-4ef1-965f-fb2725ec342e",
+  "pr": "https://github.com/stephan-nordnes-eriksen/BOB/pull/6",
   "created_by": {
     "kind": "user",
     "name": "demo"
   },
   "created": "2026-12-20T18:05:36Z",
-  "modified": "2026-12-20T18:41:22Z",
+  "modified": "2026-12-20T18:44:28Z",
   "runtime": {
-    "review_since": "2026-12-20T18:41:22Z",
-    "reviewed": "cd691a198e80cda47f4782f1d5a7c16479362adc",
-    "code_reviewed": "cd691a198e80cda47f4782f1d5a7c16479362adc",
-    "code_review_due": "cd691a198e80cda47f4782f1d5a7c16479362adc",
+    "review_since": "2026-12-20T18:44:28Z",
+    "reviewed": "ea4e9ca1e3f71aecbd96681bdb2cfa42484e0fbc",
     "check": "passed"
   }
 }
