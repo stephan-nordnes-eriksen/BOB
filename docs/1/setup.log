@@ -1,0 +1,1967 @@
+npm warn old lockfile
+npm warn old lockfile The package-lock.json file was created with an old version of npm,
+npm warn old lockfile so supplemental metadata must be fetched from the registry.
+npm warn old lockfile
+npm warn old lockfile This is a one-time fix-up, please be patient...
+npm warn old lockfile
+npm warn old lockfile Could not fetch metadata for acorn@7.4.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/acorn
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/acorn',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'acorn@7.4.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for acorn-node@1.8.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/acorn-node
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/acorn-node',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'acorn-node@1.8.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for acorn-walk@7.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/acorn-walk
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/acorn-walk',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'acorn-walk@7.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for align-text@0.1.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/align-text
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/align-text',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'align-text@0.1.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for anymatch@3.1.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/anymatch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/anymatch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'anymatch@3.1.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for anysort@2.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/anysort
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/anysort',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'anysort@2.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for async@0.2.10 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/async
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/async',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'async@0.2.10'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for async-each@1.0.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/async-each
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/async-each',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'async-each@1.0.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for balanced-match@1.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/balanced-match
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/balanced-match',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'balanced-match@1.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for binary-extensions@2.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/binary-extensions
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/binary-extensions',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'binary-extensions@2.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for brace-expansion@1.1.11 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/brace-expansion
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/brace-expansion',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'brace-expansion@1.1.11'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for braces@3.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/braces
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/braces',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'braces@3.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for browser-resolve@1.11.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/browser-resolve
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/browser-resolve',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'browser-resolve@1.11.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for brunch@4.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/brunch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/brunch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'brunch@4.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for brunch-skeletons@0.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/brunch-skeletons
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/brunch-skeletons',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'brunch-skeletons@0.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for bytes@3.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/bytes
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/bytes',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'bytes@3.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for camelcase@1.2.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/camelcase
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/camelcase',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'camelcase@1.2.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for center-align@0.1.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/center-align
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/center-align',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'center-align@0.1.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for chokidar@3.5.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/chokidar
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/chokidar',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'chokidar@3.5.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for cliui@2.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/cliui
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/cliui',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'cliui@2.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for coffee-script@1.12.7 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/coffee-script
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/coffee-script',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'coffee-script@1.12.7'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for coffee-script-brunch@1.8.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/coffee-script-brunch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/coffee-script-brunch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'coffee-script-brunch@1.8.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for coffee-script@1.8.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/coffee-script
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/coffee-script',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'coffee-script@1.8.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for mkdirp@0.3.5 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/mkdirp
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/mkdirp',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'mkdirp@0.3.5'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for coffeescript@2.7.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/coffeescript
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/coffeescript',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'coffeescript@2.7.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for colorette@1.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/colorette
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/colorette',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'colorette@1.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for commander@5.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/commander
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/commander',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'commander@5.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for commonjs-require-definition@0.6.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/commonjs-require-definition
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/commonjs-require-definition',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'commonjs-require-definition@0.6.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for concat-map@0.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/concat-map
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/concat-map',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'concat-map@0.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for content-disposition@0.5.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/content-disposition
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/content-disposition',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'content-disposition@0.5.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for debug@4.3.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/debug
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/debug',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'debug@4.3.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for decamelize@1.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/decamelize
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/decamelize',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'decamelize@1.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for deep-assign@2.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/deep-assign
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/deep-assign',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'deep-assign@2.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for defined@1.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/defined
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/defined',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'defined@1.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for deppack@0.10.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/deppack
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/deppack',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'deppack@0.10.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for deps-install@0.2.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/deps-install
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/deps-install',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'deps-install@0.2.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for detective@5.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/detective
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/detective',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'detective@5.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fast-levenshtein@1.1.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fast-levenshtein
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fast-levenshtein',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fast-levenshtein@1.1.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fast-url-parser@1.1.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fast-url-parser
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fast-url-parser',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fast-url-parser@1.1.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fcache@0.3.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fcache
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fcache',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fcache@0.3.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fill-range@7.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fill-range
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fill-range',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fill-range@7.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fs.realpath@1.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fs.realpath
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fs.realpath',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fs.realpath@1.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for fsevents@2.3.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/fsevents
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/fsevents',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'fsevents@2.3.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for glob@7.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/glob
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/glob',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'glob@7.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for glob-parent@5.1.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/glob-parent
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/glob-parent',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'glob-parent@5.1.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for hosted-git-info@3.0.8 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/hosted-git-info
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/hosted-git-info',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'hosted-git-info@3.0.8'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for inflight@1.0.6 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/inflight
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/inflight',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'inflight@1.0.6'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for inherits@2.0.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/inherits
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/inherits',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'inherits@2.0.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-binary-path@2.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-binary-path
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-binary-path',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-binary-path@2.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-buffer@1.1.6 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-buffer
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-buffer',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-buffer@1.1.6'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-extglob@2.1.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-extglob
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-extglob',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-extglob@2.1.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-glob@4.0.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-glob
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-glob',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-glob@4.0.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-number@7.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-number
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-number',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-number@7.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for is-obj@1.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/is-obj
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/is-obj',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'is-obj@1.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for javascript-brunch@1.7.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/javascript-brunch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/javascript-brunch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'javascript-brunch@1.7.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for esprima@1.0.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/esprima
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/esprima',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'esprima@1.0.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for kind-of@3.2.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/kind-of
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/kind-of',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'kind-of@3.2.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for lazy-cache@1.0.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/lazy-cache
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/lazy-cache',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'lazy-cache@1.0.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for loggy@1.0.8 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/loggy
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/loggy',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'loggy@1.0.8'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for longest@1.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/longest
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/longest',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'longest@1.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for lru-cache@6.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/lru-cache
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/lru-cache',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'lru-cache@6.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for mime-db@1.33.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/mime-db
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/mime-db',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'mime-db@1.33.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for mime-types@2.1.18 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/mime-types
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/mime-types',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'mime-types@2.1.18'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for minimatch@3.1.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/minimatch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/minimatch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'minimatch@3.1.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for minimist@1.2.6 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/minimist
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/minimist',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'minimist@1.2.6'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for ms@2.1.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/ms
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/ms',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'ms@2.1.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for native-notifier@0.1.6 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/native-notifier
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/native-notifier',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'native-notifier@0.1.6'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for ncp@2.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/ncp
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/ncp',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'ncp@2.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for normalize-git-url@3.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/normalize-git-url
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/normalize-git-url',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'normalize-git-url@3.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for normalize-path@3.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/normalize-path
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/normalize-path',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'normalize-path@3.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for once@1.4.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/once
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/once',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'once@1.4.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for path-is-absolute@1.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/path-is-absolute
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/path-is-absolute',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'path-is-absolute@1.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for path-is-inside@1.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/path-is-inside
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/path-is-inside',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'path-is-inside@1.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for path-to-regexp@2.2.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/path-to-regexp
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/path-to-regexp',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'path-to-regexp@2.2.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for picomatch@2.3.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/picomatch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/picomatch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'picomatch@2.3.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for punycode@1.4.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/punycode
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/punycode',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'punycode@1.4.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for range-parser@1.2.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/range-parser
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/range-parser',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'range-parser@1.2.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for readdirp@3.6.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/readdirp
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/readdirp',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'readdirp@3.6.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for repeat-string@1.6.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/repeat-string
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/repeat-string',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'repeat-string@1.6.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for resolve@1.1.7 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/resolve
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/resolve',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'resolve@1.1.7'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for right-align@0.1.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/right-align
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/right-align',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'right-align@0.1.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for semver@6.3.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/semver
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/semver',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'semver@6.3.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for serve-handler@6.1.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/serve-handler
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/serve-handler',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'serve-handler@6.1.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for minimatch@3.0.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/minimatch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/minimatch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'minimatch@3.0.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for since-app-start@0.3.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/since-app-start
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/since-app-start',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'since-app-start@0.3.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for debug@3.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/debug
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/debug',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'debug@3.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for ms@2.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/ms
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/ms',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'ms@2.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for skemata@0.1.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/skemata
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/skemata',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'skemata@0.1.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for source-map@0.5.7 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/source-map
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/source-map',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'source-map@0.5.7'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for tag-shell@0.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/tag-shell
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/tag-shell',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'tag-shell@0.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for to-regex-range@5.0.1 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/to-regex-range
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/to-regex-range',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'to-regex-range@5.0.1'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for true-case-path@1.0.3 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/true-case-path
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/true-case-path',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'true-case-path@1.0.3'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for uglify-js@3.15.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/uglify-js
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/uglify-js',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'uglify-js@3.15.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for uglify-js-brunch@2.10.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/uglify-js-brunch
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/uglify-js-brunch',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'uglify-js-brunch@2.10.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for uglify-js@2.6.4 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/uglify-js
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/uglify-js',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'uglify-js@2.6.4'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for uglify-to-browserify@1.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/uglify-to-browserify
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/uglify-to-browserify',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'uglify-to-browserify@1.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for universal-path@0.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/universal-path
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/universal-path',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'universal-path@0.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for window-size@0.1.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/window-size
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/window-size',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'window-size@0.1.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for wordwrap@0.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/wordwrap
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/wordwrap',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'wordwrap@0.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for wrappy@1.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/wrappy
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/wrappy',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'wrappy@1.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for xtend@4.0.2 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/xtend
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/xtend',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'xtend@4.0.2'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for yallist@4.0.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/yallist
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/yallist',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'yallist@4.0.0'
+npm warn old lockfile }
+npm warn old lockfile Could not fetch metadata for yargs@3.10.0 HttpErrorGeneral: 403 host is not on the allow list - GET https://registry.npmjs.org/yargs
+npm warn old lockfile     at /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:103:15
+npm warn old lockfile     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+npm warn old lockfile     at async RegistryFetcher.packument (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+npm warn old lockfile     at async RegistryFetcher.manifest (/Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+npm warn old lockfile     at async /Users/stephaneriksen/.nvm/versions/node/v22.22.3/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:715:24 {
+npm warn old lockfile   headers: [Object: null prototype] {
+npm warn old lockfile     'content-type': [ 'text/plain' ],
+npm warn old lockfile     'x-proxy-error': [ 'blocked-by-allowlist' ],
+npm warn old lockfile     'x-fetch-attempts': [ '1' ],
+npm warn old lockfile     'x-local-cache-status': [ 'skip' ]
+npm warn old lockfile   },
+npm warn old lockfile   statusCode: 403,
+npm warn old lockfile   code: 'E403',
+npm warn old lockfile   method: 'GET',
+npm warn old lockfile   uri: 'https://registry.npmjs.org/yargs',
+npm warn old lockfile   body: <Buffer 43 6f 6e 6e 65 63 74 69 6f 6e 20 62 6c 6f 63 6b 65 64 20 62 79 20 6e 65 74 77 6f 72 6b 20 61 6c 6c 6f 77 6c 69 73 74>,
+npm warn old lockfile   pkgid: 'yargs@3.10.0'
+npm warn old lockfile }
+(node:80171) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 socket listeners added to [ClientRequest]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+tm: no result after 10m0s

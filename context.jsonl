@@ -1,0 +1,46 @@
+{"time":"2026-12-20T18:17:05Z","task":1,"kind":"task input","bytes":612}
+{"time":"2026-12-20T18:17:05Z","task":1,"kind":"tm system prompt","bytes":3556}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash output","key":"cat","bytes":20499}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git input","key":"git log","calls":2,"bytes":635}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash output","key":"find","bytes":967}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash input","key":"pwd","calls":1,"bytes":133}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash output","key":"pwd","bytes":1946}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash input","key":"find","calls":1,"bytes":207}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"model text","bytes":104}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git output","key":"git log","bytes":1092}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git input","key":"git ls-files","calls":1,"bytes":238}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git output","key":"git ls-files","bytes":2979}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git input","key":"git diff","calls":1,"bytes":275}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"git output","key":"git diff","bytes":785}
+{"time":"2026-12-20T18:18:06Z","task":1,"kind":"bash input","key":"cat","calls":2,"bytes":279}
+{"time":"2026-12-20T18:19:07Z","task":1,"kind":"git input","key":"git log","calls":1,"bytes":331}
+{"time":"2026-12-20T18:19:07Z","task":1,"kind":"git output","key":"git log","bytes":2659}
+{"time":"2026-12-20T18:20:08Z","task":1,"kind":"git output","key":"git log","bytes":1928}
+{"time":"2026-12-20T18:20:08Z","task":1,"kind":"bash output","key":"npm config","bytes":5407}
+{"time":"2026-12-20T18:20:08Z","task":1,"kind":"bash input","key":"npm config","calls":2,"bytes":478}
+{"time":"2026-12-20T18:21:16Z","task":1,"kind":"model text","bytes":151}
+{"time":"2026-12-20T18:21:16Z","task":1,"kind":"bash input","key":"mkdir","calls":1,"bytes":4601}
+{"time":"2026-12-20T18:22:16Z","task":1,"kind":"bash output","key":"mkdir","bytes":2733}
+{"time":"2026-12-20T18:22:16Z","task":1,"kind":"model text","bytes":84}
+{"time":"2026-12-20T18:22:16Z","task":1,"kind":"bash input","key":"pwd","calls":1,"bytes":160}
+{"time":"2026-12-20T18:22:16Z","task":1,"kind":"bash output","key":"pwd","bytes":50}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff output","key":"src/BOBChildArray.ts","bytes":169}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"git input","key":"git rm","calls":1,"bytes":384}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff output","key":"src/BOB.ts","bytes":159}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"bash output","key":"cat","bytes":31}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff input","key":"package.json","calls":1,"bytes":922}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"bash input","key":"python3","calls":1,"bytes":3313}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff input","key":"src/BOB.ts","calls":1,"bytes":7017}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff input","key":"src/BOBChildArray.ts","calls":1,"bytes":4406}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"bash input","key":"cat","calls":1,"bytes":630}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"bash input","key":"node","calls":1,"bytes":1600}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"bash output","key":"node","bytes":2946}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"git output","key":"git rm","bytes":436}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"model text","bytes":129}
+{"time":"2026-12-20T18:24:24Z","task":1,"kind":"code diff output","key":"package.json","bytes":171}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"bash output","key":"python3","bytes":101}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"tm mcp input","key":"mcp__tm__write_document","calls":1,"bytes":889}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"tm mcp output","key":"mcp__tm__write_document","bytes":24}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"model text","bytes":2393}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"tm mcp input","key":"mcp__tm__request_agent_change","calls":1,"bytes":427}
+{"time":"2026-12-20T18:24:41Z","task":1,"kind":"tm mcp output","key":"mcp__tm__request_agent_change","bytes":157}
