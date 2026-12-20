@@ -9,262 +9,262 @@
 
   dist/index.js  9.0kb
 
-⚡ Done in 19ms
+⚡ Done in 12ms
 
   dist/BOB.standalone.min.js  5.1kb
 
-⚡ Done in 10ms
+⚡ Done in 46ms
 TAP version 13
 # Subtest: tag
 ok 1 - tag
   ---
-  duration_ms: 0.865584
+  duration_ms: 0.841417
   type: 'test'
   ...
 # Subtest: s
 ok 2 - s
   ---
-  duration_ms: 0.1335
+  duration_ms: 0.123333
   type: 'test'
   ...
 # Subtest: class
 ok 3 - class
   ---
-  duration_ms: 0.100584
+  duration_ms: 0.093167
   type: 'test'
   ...
 # Subtest: id
 ok 4 - id
   ---
-  duration_ms: 0.061042
+  duration_ms: 0.062792
   type: 'test'
   ...
 # Subtest: selector class
 ok 5 - selector class
   ---
-  duration_ms: 0.122083
+  duration_ms: 0.118791
   type: 'test'
   ...
 # Subtest: selector id
 ok 6 - selector id
   ---
-  duration_ms: 0.050917
+  duration_ms: 0.048208
   type: 'test'
   ...
 # Subtest: style
 ok 7 - style
   ---
-  duration_ms: 0.130208
+  duration_ms: 0.129167
   type: 'test'
   ...
 # Subtest: content
 ok 8 - content
   ---
-  duration_ms: 0.158459
+  duration_ms: 0.158833
   type: 'test'
   ...
 # Subtest: attributes
 ok 9 - attributes
   ---
-  duration_ms: 0.319542
+  duration_ms: 0.316375
   type: 'test'
   ...
 # Subtest: append
 ok 10 - append
   ---
-  duration_ms: 0.330292
+  duration_ms: 0.336292
   type: 'test'
   ...
 # Subtest: prepend
 ok 11 - prepend
   ---
-  duration_ms: 0.12325
+  duration_ms: 0.1235
   type: 'test'
   ...
 # Subtest: insert
 ok 12 - insert
   ---
-  duration_ms: 0.051083
+  duration_ms: 0.052834
   type: 'test'
   ...
 # Subtest: append id
 ok 13 - append id
   ---
-  duration_ms: 0.040875
+  duration_ms: 0.041916
   type: 'test'
   ...
 # Subtest: append up id
 ok 14 - append up id
   ---
-  duration_ms: 40.304708
+  duration_ms: 0.043417
   type: 'test'
   ...
 # Subtest: do content
 ok 15 - do content
   ---
-  duration_ms: 5.303833
+  duration_ms: 134.308041
   type: 'test'
   ...
 # Subtest: do options id
 ok 16 - do options id
   ---
-  duration_ms: 0.129875
+  duration_ms: 12.722875
   type: 'test'
   ...
 # Subtest: do up id
 ok 17 - do up id
   ---
-  duration_ms: 0.079542
+  duration_ms: 0.181666
   type: 'test'
   ...
 # Subtest: do function
 ok 18 - do function
   ---
-  duration_ms: 0.062333
+  duration_ms: 0.076709
   type: 'test'
   ...
 # Subtest: shorthand
 ok 19 - shorthand
   ---
-  duration_ms: 2.799583
+  duration_ms: 0.191583
   type: 'test'
   ...
 # Subtest: pretty
 ok 20 - pretty
   ---
-  duration_ms: 0.160959
+  duration_ms: 0.061292
   type: 'test'
   ...
 # Subtest: pretty prepend
 ok 21 - pretty prepend
   ---
-  duration_ms: 0.048875
+  duration_ms: 0.044917
   type: 'test'
   ...
 # Subtest: team
 ok 22 - team
   ---
-  duration_ms: 0.056333
+  duration_ms: 0.049667
   type: 'test'
   ...
 # Subtest: wrapper
 ok 23 - wrapper
   ---
-  duration_ms: 5.291333
+  duration_ms: 0.050583
   type: 'test'
   ...
 # Subtest: onclick
 ok 24 - onclick
   ---
-  duration_ms: 0.163833
+  duration_ms: 0.065709
   type: 'test'
   ...
 # Subtest: onclick prepend
 ok 25 - onclick prepend
   ---
-  duration_ms: 19.221667
+  duration_ms: 0.077
   type: 'test'
   ...
 # Subtest: void with content
 ok 26 - void with content
   ---
-  duration_ms: 0.057166
+  duration_ms: 0.041542
   type: 'test'
   ...
 # Subtest: option overridden
 ok 27 - option overridden
   ---
-  duration_ms: 0.058417
+  duration_ms: 0.045416
   type: 'test'
   ...
 # Subtest: option kept
 ok 28 - option kept
   ---
-  duration_ms: 0.038416
+  duration_ms: 0.036625
   type: 'test'
   ...
 # Subtest: multi append
 ok 29 - multi append
   ---
-  duration_ms: 0.035917
+  duration_ms: 0.035292
   type: 'test'
   ...
 # Subtest: do append
 ok 30 - do append
   ---
-  duration_ms: 0.076167
+  duration_ms: 0.063958
   type: 'test'
   ...
 # Subtest: do prepend
 ok 31 - do prepend
   ---
-  duration_ms: 0.064459
+  duration_ms: 0.060041
   type: 'test'
   ...
 # Subtest: do insert insert
 ok 32 - do insert insert
   ---
-  duration_ms: 0.051583
+  duration_ms: 0.051125
   type: 'test'
   ...
 # Subtest: do pp
 ok 33 - do pp
   ---
-  duration_ms: 0.045125
+  duration_ms: 0.042875
   type: 'test'
   ...
 # Subtest: do do empty
 ok 34 - do do empty
   ---
-  duration_ms: 0.045917
+  duration_ms: 0.046459
   type: 'test'
   ...
 # Subtest: insert BOB instance
 ok 35 - insert BOB instance
   ---
-  duration_ms: 0.1115
+  duration_ms: 0.098959
   type: 'test'
   ...
 # Subtest: standalone build defines a global BOB
 ok 36 - standalone build defines a global BOB
   ---
-  duration_ms: 7.979542
+  duration_ms: 9.643791
   type: 'test'
   ...
 # Subtest: invalid selector content
 ok 37 - invalid selector content
   ---
-  duration_ms: 0.637375
+  duration_ms: 0.326041
   type: 'test'
   ...
 # Subtest: invalid selector insert
 ok 38 - invalid selector insert
   ---
-  duration_ms: 0.09825
+  duration_ms: 0.066208
   type: 'test'
   ...
 # Subtest: invalid selector
 ok 39 - invalid selector
   ---
-  duration_ms: 0.067042
+  duration_ms: 0.056
   type: 'test'
   ...
 # Subtest: nested do
 ok 40 - nested do
   ---
-  duration_ms: 0.166208
+  duration_ms: 0.074917
   type: 'test'
   ...
 # Subtest: attribute values are escaped
 ok 41 - attribute values are escaped
   ---
-  duration_ms: 0.069292
+  duration_ms: 0.073125
   type: 'test'
   ...
 # Subtest: text content is not escaped
 ok 42 - text content is not escaped
   ---
-  duration_ms: 0.043416
+  duration_ms: 0.037
   type: 'test'
   ...
 1..42
@@ -275,4 +275,4 @@ ok 42 - text content is not escaped
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 1323.173375
+# duration_ms 993.86875

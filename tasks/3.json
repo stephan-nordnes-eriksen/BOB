@@ -2,7 +2,7 @@
   "id": 3,
   "description": "BOB (src/BOB.ts, method s()) joins attribute values, class, id, style and text content into the markup without any escaping. This was already the case in 0.1.1, and the TypeScript port kept it. A `\"` or `\u003c` in data passed in, for example through BOB.data, breaks out of the attribute or the element: `new BOB(\"ul\").do(['x\" onmouseover=\"alert(1)']).i(\"li\", {title: BOB.data}).s()` returns `\u003cli title=\"x\" onmouseover=\"alert(1)\"\u003e`, which becomes XSS once the string is put into a page. Decide between two fixes: (a) escape `\u0026 \u003c \u003e \"` in attribute values, and maybe in text content (this is a breaking change, because the README shows raw content such as \"BOB is awesome! \u003c3\"); or (b) document in the README that all input must be trusted or escaped by the caller. Add tests for the chosen behaviour in test/BOB.test.js.",
   "title": "Escape attribute values and text",
-  "status": "active",
+  "status": "review",
   "priority": "M",
   "tags": [
     "security"
@@ -19,17 +19,17 @@
   "base": "origin/master",
   "base_commit": "957519420c550b462cc5040aff9692934de31f53",
   "session": "f2c16b10-fd13-45a0-a9f6-8cb47da1ec47",
+  "pr": "https://github.com/stephan-nordnes-eriksen/BOB/pull/7",
   "created_by": {
     "kind": "agent",
     "name": "default",
     "task": 1
   },
   "created": "2026-12-20T18:43:41Z",
-  "modified": "2026-12-20T22:44:21Z",
+  "modified": "2026-12-20T22:47:00Z",
   "runtime": {
-    "pid": 48208,
+    "review_since": "2026-12-20T22:47:00Z",
     "reviewed": "5926ac75b39ca66c88bc519c60fe4008e0e5136d",
-    "code_reviewed": "5926ac75b39ca66c88bc519c60fe4008e0e5136d",
-    "code_review_due": "5926ac75b39ca66c88bc519c60fe4008e0e5136d"
+    "check": "passed"
   }
 }
