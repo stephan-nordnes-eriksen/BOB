@@ -48,16 +48,17 @@ export default class BOB {
 		return typeof data === "function" ? data() : data;
 	}
 
-	parent: BOB | null = null;
-	options: Options = {};
-	preBob: BOB | null = null;
-	innerBob: BOB | null = null;
-	postBob: BOB | null = null;
-	type = "";
-	object_class: unknown = null;
-	object_id: unknown = null;
-	object_content: unknown = "";
-	object_style: unknown = null;
+	// declare: no initializers, so the early return below leaves them unset like 0.1.1 did.
+	declare parent: BOB | null;
+	declare options: Options;
+	declare preBob: BOB | null;
+	declare innerBob: BOB | null;
+	declare postBob: BOB | null;
+	declare type: string;
+	declare object_class: unknown;
+	declare object_id: unknown;
+	declare object_content: unknown;
+	declare object_style: unknown;
 
 	constructor(
 		selector: string,
@@ -75,6 +76,7 @@ export default class BOB {
 		this.parent = parent;
 
 		//Flatting so BOB.data gets parsed out to the correct thing.
+		this.options = {};
 		if (options) {
 			for (const key in options) {
 				this.options[key] = BOB.toVariable(options[key]);
@@ -86,6 +88,10 @@ export default class BOB {
 		this.postBob = postBob;
 
 		this.type = selector;
+		this.object_class = null;
+		this.object_id = null;
+		this.object_content = "";
+		this.object_style = null;
 
 		if (selector.indexOf(".") > -1) {
 			[this.type, this.object_class] = selector.split(".");

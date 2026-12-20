@@ -2,7 +2,7 @@
   "name": "bob-xml",
   "description": "BOB is a javascript library for building complex html structures",
   "author": "Stephan Nordnes Eriksen <stephanruler@gmail.com>",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "license": "MIT",
   "repository": "https://github.com/stephan-nordnes-eriksen/BOB",
   "main": "./dist/index.js",
@@ -10,11 +10,8 @@
   "files": [
     "dist"
   ],
-  "engines": {
-    "node": ">=22"
-  },
   "scripts": {
-    "build": "tsc && esbuild src/index.ts --bundle --keep-names --format=cjs --outfile=dist/index.js && esbuild src/index.ts --bundle --keep-names --format=iife --global-name=BOB --minify --outfile=dist/BOB.standalone.min.js",
+    "build": "tsc && esbuild src/index.ts --bundle --keep-names --format=cjs --target=es2015 --outfile=dist/index.js && esbuild src/index.ts --bundle --keep-names --format=iife --target=es2015 --global-name=BOB --minify --outfile=dist/BOB.standalone.min.js",
     "test": "npm run build && node --test",
     "prepublishOnly": "npm test"
   },

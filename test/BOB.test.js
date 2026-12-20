@@ -54,6 +54,20 @@ test("standalone build defines a global BOB", () => {
   assert.equal(new context.BOB("ul").do([1, 2]).i("li").co(context.BOB.d).s(), "<ul><li>1</li><li>2</li></ul>");
 });
 
+// A selector with a space logs an error and leaves the instance unset, as in 0.1.1.
+const invalidCases = [
+  ["invalid selector content", () => new BOB("div foo").co("x").s(), "<undefined>x</undefined>"],
+  ["invalid selector insert", () => new BOB("div").i("p a").co("x").s(), "<undefined>x</undefined>"],
+  ["invalid selector", () => new BOB("div foo").s(), "<undefined></undefined>"],
+];
+
+for (const [name, build, expected] of invalidCases) {
+  test(name, (t) => {
+    t.mock.method(console, "error", () => {});
+    assert.equal(build(), expected);
+  });
+}
+
 // 0.1.1 threw "i is not defined" here.
 test("nested do", () => {
   assert.equal(
