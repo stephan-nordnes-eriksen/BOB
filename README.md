@@ -98,6 +98,9 @@ new BOB("div", {"data-BOB-is-cool": "Yes it is", "data-very-cool": "indeed"}).s(
 //=> "<div data-BOB-is-cool="Yes it is" data-very-cool="indeed"></div>"
 ```
 
+## Escaping
+BOB escapes `& < > "` in attribute values, class, id and style. It does **not** escape text content (`.content()` / `.co()`), so that you can put markup in it. Escape untrusted text yourself before you pass it as content, or the result can contain script (XSS).
+
 ## Building and appending/prepending tags:
 ```js
 new BOB("div").append("span").s()
