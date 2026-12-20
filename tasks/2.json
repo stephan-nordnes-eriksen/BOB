@@ -6,8 +6,7 @@
   "priority": "L",
   "tags": [
     "ci",
-    "followup",
-    "optional"
+    "followup"
   ],
   "responsible": "demo",
   "auto_start": true,
@@ -20,5 +19,5 @@
     "task": 1
   },
   "created": "2026-12-20T18:37:43Z",
-  "modified": "2026-12-20T19:23:15Z"
+  "modified": "2026-12-20T22:38:50Z"
 }
