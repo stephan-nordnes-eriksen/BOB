@@ -1,0 +1,21 @@
+{
+  "id": 3,
+  "description": "BOB (src/BOB.ts, method s()) joins attribute values, class, id, style and text content into the markup without any escaping. This was already the case in 0.1.1, and the TypeScript port kept it. A `\"` or `\u003c` in data passed in, for example through BOB.data, breaks out of the attribute or the element: `new BOB(\"ul\").do(['x\" onmouseover=\"alert(1)']).i(\"li\", {title: BOB.data}).s()` returns `\u003cli title=\"x\" onmouseover=\"alert(1)\"\u003e`, which becomes XSS once the string is put into a page. Decide between two fixes: (a) escape `\u0026 \u003c \u003e \"` in attribute values, and maybe in text content (this is a breaking change, because the README shows raw content such as \"BOB is awesome! \u003c3\"); or (b) document in the README that all input must be trusted or escaped by the caller. Add tests for the chosen behaviour in test/BOB.test.js.",
+  "title": "Escape attribute values and text",
+  "status": "pending",
+  "priority": "M",
+  "tags": [
+    "security"
+  ],
+  "responsible": "demo",
+  "related_to": [
+    1
+  ],
+  "created_by": {
+    "kind": "agent",
+    "name": "default",
+    "task": 1
+  },
+  "created": "2026-12-20T18:43:41Z",
+  "modified": "2026-12-20T18:43:41Z"
+}
