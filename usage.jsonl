@@ -3,3 +3,4 @@
 {"time":"2026-12-20T18:04:42Z","feature":"assist","input":2,"output":913,"cache_read":1363,"cache_write":745,"cost":0.00061933,"ms":4808,"model":"claude-haiku-5-5","turns":2}
 {"time":"2026-12-20T18:24:41Z","feature":"task","task":1,"input":44,"output":44814,"cache_read":1168087,"cache_write":72814,"cost":1.7125854000000003,"ms":426867,"model":"claude-opus-5-5","turns":23}
 {"time":"2026-12-20T18:38:08Z","feature":"task","task":1,"input":28,"output":8139,"cache_read":1260427,"cache_write":16242,"cost":0.5449134,"ms":105121,"model":"claude-opus-5-5","turns":15}
+{"time":"2026-12-20T18:38:44Z","feature":"task_review","task":1,"input":2,"output":449,"cache_read":0,"cache_write":40497,"cost":0.166482,"ms":4525,"model":"claude-sonnet-5-5","turns":2}
