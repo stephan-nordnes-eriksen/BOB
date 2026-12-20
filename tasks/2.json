@@ -10,6 +10,7 @@
     "optional"
   ],
   "responsible": "demo",
+  "auto_start": true,
   "blocked_by": [
     1
   ],
@@ -19,5 +20,5 @@
     "task": 1
   },
   "created": "2026-12-20T18:37:43Z",
-  "modified": "2026-12-20T18:37:43Z"
+  "modified": "2026-12-20T19:23:15Z"
 }
