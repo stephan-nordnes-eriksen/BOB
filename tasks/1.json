@@ -2,7 +2,7 @@
   "id": 1,
   "description": "This repository is quite old. I want to modernise it. Convert the coffeescript to typescript, and add any build step that is necessary. Also, update node versions and any dependency. In short, bring it up-to-date",
   "title": "Convert CoffeeScript to TypeScript, modernise repo",
-  "status": "review",
+  "status": "done",
   "tags": [
     "typescript",
     "migration",
@@ -27,9 +27,9 @@
     "name": "demo"
   },
   "created": "2026-12-20T18:05:36Z",
-  "modified": "2026-12-20T18:44:28Z",
+  "modified": "2026-12-20T19:23:06Z",
+  "completed": "2026-12-20T19:23:06Z",
   "runtime": {
-    "review_since": "2026-12-20T18:44:28Z",
     "reviewed": "ea4e9ca1e3f71aecbd96681bdb2cfa42484e0fbc",
     "check": "passed"
   }
