@@ -9,3 +9,6 @@
 {"time":"2026-12-20T19:18:17Z","feature":"side_chat","task":1,"input":8,"output":1623,"cache_read":482515,"cache_write":3164,"cost":0.154307,"ms":21410,"model":"claude-opus-5-5","turns":4}
 {"time":"2026-12-20T19:19:55Z","feature":"side_chat","task":1,"input":4,"output":769,"cache_read":122065,"cache_write":633,"cost":0.044873,"ms":8220,"model":"claude-opus-5-5","turns":1}
 {"time":"2026-12-20T19:21:29Z","feature":"side_chat","task":1,"input":4,"output":86,"cache_read":122698,"cache_write":926,"cost":0.0336836,"ms":2919,"model":"claude-opus-5-5","turns":1}
+{"time":"2026-12-20T22:39:13Z","feature":"overlap","task":2,"input":2,"output":226,"cache_read":1069,"cache_write":1071,"cost":0.00033809,"ms":1539,"model":"claude-haiku-5-5","turns":2}
+{"time":"2026-12-20T22:42:00Z","feature":"task","task":3,"input":14,"output":2976,"cache_read":185127,"cache_write":12538,"cost":0.1969054,"ms":40399,"model":"claude-opus-5-5","turns":7}
+{"time":"2026-12-20T22:42:03Z","feature":"task","task":2,"input":10,"output":1681,"cache_read":117444,"cache_write":8032,"cost":0.12140480000000001,"ms":45142,"model":"claude-opus-5-5","turns":6}

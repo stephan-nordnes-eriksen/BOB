@@ -73,3 +73,25 @@
 {"time":"2026-12-20T18:43:56Z","kind":"mcp","ms":103,"calls":2,"call_ms":103,"task":1,"action":"review fix"}
 {"time":"2026-12-20T18:44:21Z","kind":"check","ms":24558,"task":1,"action":"review fix"}
 {"time":"2026-12-20T18:44:28Z","kind":"delivery","ms":7527,"task":1,"action":"review fix"}
+{"time":"2026-12-20T22:39:13Z","kind":"model","ms":5761,"task":2,"action":"overlap"}
+{"time":"2026-12-20T22:40:29Z","kind":"setup","ms":81384,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:40:34Z","kind":"setup","ms":82456,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:41:18Z","kind":"startup","ms":48957,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:41:20Z","kind":"startup","ms":45686,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:41:30Z","kind":"model","ms":8111,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:41:30Z","kind":"git","ms":199,"command":"git log","calls":1,"call_ms":199,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:41:38Z","kind":"bash","ms":223,"command":"cat","calls":1,"call_ms":223,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:41:38Z","kind":"bash","ms":383,"command":"sed","calls":1,"call_ms":383,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:41:38Z","kind":"model","ms":16891,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:00Z","kind":"bash","ms":4041,"command":"python3","calls":1,"call_ms":4041,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:00Z","kind":"model","ms":14851,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:00Z","kind":"bash","ms":1735,"command":"npm test","calls":1,"call_ms":1735,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:00Z","kind":"bash","ms":1904,"command":"\"","calls":1,"call_ms":1904,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:00Z","kind":"mcp","ms":77,"calls":1,"call_ms":77,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:03Z","kind":"bash","ms":23774,"command":"mkdir","calls":1,"call_ms":23774,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:03Z","kind":"model","ms":11534,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:03Z","kind":"git","ms":278,"command":"git commit","calls":1,"call_ms":505,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:03Z","kind":"ci","ms":935,"calls":1,"call_ms":1163,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:03Z","kind":"mcp","ms":9,"calls":1,"call_ms":9,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:46Z","kind":"check","ms":44731,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:49Z","kind":"delivery","ms":3567,"task":3,"action":"first run"}
