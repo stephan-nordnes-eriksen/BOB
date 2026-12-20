@@ -95,3 +95,5 @@
 {"time":"2026-12-20T22:42:03Z","kind":"mcp","ms":9,"calls":1,"call_ms":9,"task":2,"action":"first run"}
 {"time":"2026-12-20T22:42:46Z","kind":"check","ms":44731,"task":3,"action":"first run"}
 {"time":"2026-12-20T22:42:49Z","kind":"delivery","ms":3567,"task":3,"action":"first run"}
+{"time":"2026-12-20T22:42:50Z","kind":"check","ms":46800,"task":2,"action":"first run"}
+{"time":"2026-12-20T22:42:51Z","kind":"delivery","ms":774,"task":2,"action":"first run"}

@@ -2,7 +2,7 @@
   "id": 2,
   "description": "Add a GitHub Actions workflow (.github/workflows/ci.yml) that runs `npm ci` and `npm test` on push and pull_request, with a matrix over the supported Node LTS versions (22, 24, and the newest LTS). The repo has no CI today; `npm test` builds with tsc + esbuild and runs node:test against the built dist/. Task 1 only tested on Node 22 locally.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Every PR is checked on each supported Node version, including Node 24 from .nvmrc, which task 1 could not test locally.\n\nCon: About 20 lines of YAML to keep current, and some GitHub Actions minutes for each push.",
   "title": "Add CI for build and tests",
-  "status": "active",
+  "status": "review",
   "priority": "L",
   "tags": [
     "ci",
@@ -14,6 +14,9 @@
   "blocked_by": [
     1
   ],
+  "annotations": [
+    "Pull request: tm did not push tm/2, because the branch changes protected files (push_gate_paths): .github/workflows/ci.yml. The forge runs a changed workflow of the branch with the secrets of the repository. Examine the change. Then run 'tm 2 push', or click 'Permit push' in the GUI."
+  ],
   "base": "origin/master",
   "base_commit": "957519420c550b462cc5040aff9692934de31f53",
   "session": "ebd46e20-761c-46b8-b827-52c003161821",
@@ -23,8 +26,10 @@
     "task": 1
   },
   "created": "2026-12-20T18:37:43Z",
-  "modified": "2026-12-20T22:39:09Z",
+  "modified": "2026-12-20T22:42:51Z",
   "runtime": {
-    "pid": 62392
+    "review_since": "2026-12-20T22:42:51Z",
+    "push_held": "7d0e16137579b11470c2c9318e2a00d2ce4cc29f",
+    "check": "passed"
   }
 }
